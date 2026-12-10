@@ -11,7 +11,7 @@ export default {
   worker: {
     name: "craftz-test",
     domains: ["craftz-test.amitkaps.com"],
-    compatibilityDate: "2026-12-07",
+    compatibilityDate: "2026-12-08",
     workersDev: false,
     previewUrls: false,
   },
