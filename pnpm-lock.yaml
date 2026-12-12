@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@amitkaps/craftz':
-        specifier: 0.37.0
-        version: 0.37.0(vite-plus@1.10.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(publint@0.3.25))
+        specifier: file:/private/tmp/claude-501/-Users-amitkaps-code-amitkaps-craftz/be59d037-07a1-4a12-afc2-526188ab6ab9/scratchpad/pack/amitkaps-craftz-0.37.0.tgz
+        version: file:../../../../../private/tmp/claude-501/-Users-amitkaps-code-amitkaps-craftz/be59d037-07a1-4a12-afc2-526188ab6ab9/scratchpad/pack/amitkaps-craftz-0.37.0.tgz(vite-plus@1.10.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(publint@0.3.25))
       '@amitkaps/prose':
         specifier: 0.15.0
         version: 0.15.0
@@ -203,8 +203,9 @@ importers:
 
 packages:
 
-  '@amitkaps/craftz@0.37.0':
-    resolution: {integrity: sha512-z9TeYKs890lUWfqHj+2h8Ej+GYW26YlEJA7esnMVjXOkbCSc94gl1w2WV/fXct5bOOwEaxtyRtBwZdA2xId1kA==}
+  '@amitkaps/craftz@file:../../../../../private/tmp/claude-501/-Users-amitkaps-code-amitkaps-craftz/be59d037-07a1-4a12-afc2-526188ab6ab9/scratchpad/pack/amitkaps-craftz-0.37.0.tgz':
+    resolution: {integrity: sha512-4NREL5mUg14iybhdmWKJf8+DUEqoAc2nMiYFiCwJRmGAt8CbzRVx+MmMIhwEo6MYklChhbHQp7MCd3hDSI3Z/w==, tarball: file:../../../../../private/tmp/claude-501/-Users-amitkaps-code-amitkaps-craftz/be59d037-07a1-4a12-afc2-526188ab6ab9/scratchpad/pack/amitkaps-craftz-0.37.0.tgz}
+    version: 0.37.0
     engines: {node: '>=26.15.0'}
     hasBin: true
     peerDependencies:
@@ -1129,7 +1130,7 @@ packages:
 
 snapshots:
 
-  '@amitkaps/craftz@0.37.0(vite-plus@1.10.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(publint@0.3.25))':
+  '@amitkaps/craftz@file:../../../../../private/tmp/claude-501/-Users-amitkaps-code-amitkaps-craftz/be59d037-07a1-4a12-afc2-526188ab6ab9/scratchpad/pack/amitkaps-craftz-0.37.0.tgz(vite-plus@1.10.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(publint@0.3.25))':
     dependencies:
       vite-plus: 1.10.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(publint@0.3.25)
 
