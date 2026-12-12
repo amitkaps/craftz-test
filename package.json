@@ -1,7 +1,6 @@
 {
   "name": "@amitkaps/craftz-test",
   "version": "0.0.0",
-  "private": true,
   "description": "A package with a static site, started by craftz new to test the release cycle.",
   "homepage": "https://craftz-test.amitkaps.com",
   "license": "MIT",
@@ -36,11 +35,10 @@
     "gone": "craftz gone",
     "craftz": "craftz",
     "prepack": "pnpm run build",
-    "outline": "prose outline",
-    "preview": "vp preview"
+    "outline": "prose outline"
   },
   "devDependencies": {
-    "@amitkaps/craftz": "file:/private/tmp/claude-501/-Users-amitkaps-code-amitkaps-craftz/be59d037-07a1-4a12-afc2-526188ab6ab9/scratchpad/pack/amitkaps-craftz-0.37.0.tgz",
+    "@amitkaps/craftz": "0.37.0",
     "@amitkaps/prose": "0.15.0",
     "@types/node": "26.6.12",
     "publint": "0.3.25",
