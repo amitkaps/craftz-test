@@ -89,9 +89,13 @@ export default defineConfig({
     cache: { scripts: false, tasks: true },
     tasks: {
       web: { command: "vp build", dependsOn: ["built"] },
-      all: { command: "true", dependsOn: ["check", "tested", "built", "web"], cache: false },
+      all: { command: "true", dependsOn: ["checked", "tested", "built", "web"], cache: false },
       tested: { command: "pnpm run test", cache: { input: [{ auto: true }, "!dist/**"] } },
       built: { command: "pnpm run build" },
+      checked: {
+        command: "pnpm run check",
+        cache: { input: [{ auto: true }, "!dist/**"], env: ["CRAFTZ_PACKED"] },
+      },
     },
   },
 });
